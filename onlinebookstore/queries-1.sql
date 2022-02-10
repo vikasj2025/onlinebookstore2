@@ -26,6 +26,7 @@ INSERT INTO tbl_category(category_name) VALUES ('Web Development');
 INSERT INTO tbl_category(category_name) VALUES ('Programming');
 INSERT INTO tbl_category(category_name) VALUES ('Databases');
 INSERT INTO tbl_category(category_name) VALUES ('Administration');
+INSERT INTO tbl_category(category_name) VALUES ('Soccer');
 
 -- insert sample data to book table
 INSERT INTO tbl_book 
@@ -793,7 +794,7 @@ INSERT INTO tbl_book
 VALUES 
 (
 	'administration-100', 
-    'cPanel User Guide and Tutorial', 
+    'David de Gea', 
     'A clear, complete guide to getting the most from cPanel. Anybody who has a web hosting account that provides cPanel, and who wants to get the most from this very powerful tool.',
     'assets/images/administration/administration-100.jpg',
     1,
